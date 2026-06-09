@@ -1,0 +1,22 @@
+2026-04-06 00:42:57,442 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加1条消息
+2026-04-06 00:42:57,442 - agent - DEBUG - middleware.py:36 - [log_before_model] HumanMessage | 给我生成我的使用报告
+2026-04-06 00:43:00,589 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fill_context_for_report({})
+2026-04-06 00:43:00,589 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fill_context_for_report 调用成功
+2026-04-06 00:43:00,590 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加3条消息
+2026-04-06 00:43:00,590 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | fill_context_for_report 已调用
+2026-04-06 00:43:02,850 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_user_id({})
+2026-04-06 00:43:02,851 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_user_id 调用成功
+2026-04-06 00:43:02,852 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加5条消息
+2026-04-06 00:43:02,852 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 1008
+2026-04-06 00:43:04,099 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_current_month({})
+2026-04-06 00:43:04,100 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_current_month 调用成功
+2026-04-06 00:43:04,100 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加7条消息
+2026-04-06 00:43:04,101 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 2025-12
+2026-04-06 00:43:06,440 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fetch_external_data({'user_id': '1008', 'month': '2025-12'})
+2026-04-06 00:43:06,442 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fetch_external_data 调用成功
+2026-04-06 00:43:06,443 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加9条消息
+2026-04-06 00:43:06,443 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | {"特征": "100㎡三居 | 三口之家 | 大理石", "效率": "覆盖率:92%\\n避障成功率:98%", "耗材": "主刷寿命:剩余55天\\n水箱加水:每日1次", "对比": "大理石地面清洁效果优于同类20%"}
+2026-04-06 00:43:08,720 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '大理石地面扫地机器人保养建议'})
+2026-04-06 00:43:11,149 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-06 00:43:11,150 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加11条消息
+2026-04-06 00:43:11,150 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 在大理石地面使用扫地机器人时，拖地后应及时清理机器人底部水渍，并每月对拖布支架进行除垢，防止水垢附着。

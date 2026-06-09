@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="131d73b0-a554-4c45-ba38-5eacc02c4cd0" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3Bfi0oGikf6UyB0rM6L2tVVMd66" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01_AGENT_TEST.executor": "Run",
+    "Python.01_API_TEST.executor": "Run",
+    "Python.01_COSINE_SIMILARITY.executor": "Run",
+    "Python.01_STR.executor": "Run",
+    "Python.01_STRING.executor": "Run",
+    "Python.02_AGENT_STREAM.executor": "Run",
+    "Python.02_INPUT.executor": "Run",
+    "Python.02_JSON.executor": "Run",
+    "Python.02_LANGCHAIN_LLMS.executor": "Run",
+    "Python.02_LANGCHAIN_WITH_TONGYI.executor": "Run",
+    "Python.02_OPENAI_USAGE.executor": "Run",
+    "Python.03_LANGCHAIN_STREAM.executor": "Run",
+    "Python.03_OPERATOR.executor": "Run",
+    "Python.03_REACT.executor": "Run",
+    "Python.03_STREAM.executor": "Run",
+    "Python.04_HISTORY.executor": "Run",
+    "Python.04_LANGCHAIN_CHAT.executor": "Run",
+    "Python.04_LANGCHAIN_STREAM.executor": "Run",
+    "Python.04_MATCH.executor": "Run",
+    "Python.04_MIDDLEWARE.executor": "Run",
+    "Python.05_LANGCHAIN_CHAT.executor": "Run",
+    "Python.05_LANGCHAIN_EMBEDDINGS.executor": "Run",
+    "Python.05_PROMPT_OPTIMIZE.executor": "Run",
+    "Python.06_JSON.executor": "Run",
+    "Python.06_LANGCHAIN_PROMPT_TEMPLATE.executor": "Run",
+    "Python.06_ZEROSHOT_PROMPT_TEMPLATE.executor": "Run",
+    "Python.07_FEWSHOT_PROMPT_TEMPLATE.executor": "Run",
+    "Python.07_PROMPT_OPTIMIZE_EXTRACT.executor": "Run",
+    "Python.08_CHAT_PROMPT_TEMPLATE.executor": "Run",
+    "Python.08_PROMPT_OPTIMIZE_MATCH.executor": "Run",
+    "Python.09_CHAIN.executor": "Run",
+    "Python.10_OP_OVERLOAD.executor": "Run",
+    "Python.11_STR_OUTPUT_PARSER.executor": "Run",
+    "Python.12_JSON_OUTPUT_PARSER.executor": "Run",
+    "Python.13_RUNNABLE_LAMBDA.executor": "Run",
+    "Python.14_MESSAGE_HISTORY.executor": "Run",
+    "Python.14_TEMP_MESSAGE_HISTORY.executor": "Run",
+    "Python.15_FILE_MESSAGE_HISTORY.executor": "Run",
+    "Python.16_CSV_LOADER.executor": "Run",
+    "Python.17_JSON_LOADER.executor": "Run",
+    "Python.18_TEXT_LOADER.executor": "Run",
+    "Python.19_PDF_LOADER.executor": "Run",
+    "Python.20_VECTOR_STORES.executor": "Run",
+    "Python.21_RAG_PROMPT.executor": "Run",
+    "Python.22_RUNNABLE_PASSTHROUGH.executor": "Run",
+    "Python.agent.executor": "Run",
+    "Python.basic_tools.executor": "Run",
+    "Python.conf_tool.executor": "Run",
+    "Python.file_uploader.executor": "Run",
+    "Python.knowledge_service.executor": "Run",
+    "Python.log_tool.executor": "Run",
+    "Python.logger_handler.executor": "Run",
+    "Python.my_agent.executor": "Run",
+    "Python.prompt_tool.executor": "Run",
+    "Python.rag_service.executor": "Run",
+    "Python.ui_application.executor": "Run",
+    "Python.vector_store_service.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "Y:/Projects/Pycharm/Learn/LearnRagAndAgent",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "sqlite"
+    ]
+  }
+}]]></component>
+  <component name="RdControllerToolWindowsLayoutState" isNewUi="true">
+    <layout>
+      <window_info id="Bookmarks" side_tool="true" />
+      <window_info id="Merge Requests" />
+      <window_info id="Backup and Sync History" />
+      <window_info id="Commit_Guest" show_stripe_button="false" />
+      <window_info id="Pull Requests" />
+      <window_info id="Learn" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.32991204" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Database Changes" />
+      <window_info anchor="bottom" id="TypeScript" />
+      <window_info anchor="bottom" id="TODO" />
+      <window_info anchor="bottom" id="File Transfer" />
+      <window_info anchor="bottom" id="HfCacheToolWindow" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Problems" order="1" />
+      <window_info anchor="bottom" id="Problems View" order="2" />
+      <window_info anchor="bottom" id="Terminal" order="3" />
+      <window_info anchor="bottom" id="Services" order="4" />
+      <window_info anchor="bottom" id="Python Packages" order="5" weight="0.1" />
+      <window_info anchor="bottom" id="Python Console" order="6" weight="0.1" />
+      <window_info anchor="right" id="Endpoints" />
+      <window_info anchor="right" id="Remote Host" />
+      <window_info anchor="right" id="Coverage" side_tool="true" />
+      <window_info anchor="right" id="SciView" />
+      <window_info anchor="right" id="Jupyter Variables" side_tool="true" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="Database" order="2" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
+      <window_info anchor="right" id="Maven" order="4" weight="0.25" />
+      <window_info anchor="right" id="Plots" order="5" weight="0.1" />
+    </layout>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\util" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\rag" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\model" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\agent\tool" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\src" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例\agent" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P6_Agent项目案例" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P4_RAG项目案例\data" />
+      <recent name="\\wsl.localhost\Ubuntu-24.04\home\zincoid\PROJECT\RagAndAgent\P3_RAG开发" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="131d73b0-a554-4c45-ba38-5eacc02c4cd0" name="更改" comment="" />
+      <created>1774886305161</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774886305161</updated>
+      <workItem from="1774886306164" duration="262000" />
+      <workItem from="1774886741724" duration="1572000" />
+      <workItem from="1774936752283" duration="6000" />
+      <workItem from="1774937251706" duration="210000" />
+      <workItem from="1774938128625" duration="12000" />
+      <workItem from="1774938149203" duration="15000" />
+      <workItem from="1774938250590" duration="12000" />
+      <workItem from="1774938308125" duration="69000" />
+      <workItem from="1774938502089" duration="198000" />
+      <workItem from="1774938726723" duration="13917000" />
+      <workItem from="1775030687340" duration="16021000" />
+      <workItem from="1775048989446" duration="2863000" />
+      <workItem from="1775051876966" duration="478000" />
+      <workItem from="1775052373520" duration="1850000" />
+      <workItem from="1775116469970" duration="9816000" />
+      <workItem from="1775126643525" duration="19254000" />
+      <workItem from="1775201954116" duration="27000" />
+      <workItem from="1775202429486" duration="77000" />
+      <workItem from="1775202878845" duration="23728000" />
+      <workItem from="1775234697137" duration="404000" />
+      <workItem from="1775286511324" duration="18628000" />
+      <workItem from="1775389507684" duration="15999000" />
+      <workItem from="1775405612096" duration="2257000" />
+      <workItem from="1775408055563" duration="6000" />
+      <workItem from="1775462616263" duration="3000" />
+      <workItem from="1775469102222" duration="33000" />
+      <workItem from="1775486751425" duration="136000" />
+      <workItem from="1775487019050" duration="56000" />
+      <workItem from="1775551635168" duration="44000" />
+      <workItem from="1775629708160" duration="638000" />
+      <workItem from="1775630469671" duration="134000" />
+      <workItem from="1775630640660" duration="740000" />
+      <workItem from="1775631972347" duration="6000" />
+      <workItem from="1775632738068" duration="73000" />
+      <workItem from="1775633944515" duration="8000" />
+      <workItem from="1775641563673" duration="33000" />
+      <workItem from="1775641656850" duration="6000" />
+      <workItem from="1775643832322" duration="177000" />
+      <workItem from="1775842731450" duration="347000" />
+      <workItem from="1775891143525" duration="17000" />
+      <workItem from="1775912117409" duration="915000" />
+      <workItem from="1775913071094" duration="11081000" />
+      <workItem from="1775924438695" duration="15000" />
+      <workItem from="1775978954393" duration="163000" />
+      <workItem from="1775979950553" duration="34000" />
+      <workItem from="1775990499773" duration="75000" />
+      <workItem from="1775990810253" duration="115000" />
+      <workItem from="1775990941572" duration="70000" />
+      <workItem from="1775991044444" duration="422000" />
+      <workItem from="1775998291196" duration="20000" />
+      <workItem from="1776002853784" duration="47000" />
+      <workItem from="1776002917444" duration="3000" />
+      <workItem from="1776183544615" duration="3000" />
+      <workItem from="1778434144445" duration="25000" />
+      <workItem from="1778933438755" duration="2000" />
+      <workItem from="1778939306947" duration="4000" />
+      <workItem from="1779099117104" duration="25000" />
+      <workItem from="1779112154978" duration="8000" />
+      <workItem from="1779363321509" duration="26000" />
+      <workItem from="1780313879496" duration="40000" />
+      <workItem from="1780313936454" duration="177000" />
+      <workItem from="1780316950391" duration="85000" />
+      <workItem from="1780317145216" duration="536000" />
+      <workItem from="1780317705745" duration="19000" />
+      <workItem from="1780328071394" duration="87000" />
+      <workItem from="1780328846103" duration="15000" />
+      <workItem from="1780979042741" duration="1309000" />
+      <workItem from="1780981651184" duration="11000" />
+      <workItem from="1780989438801" duration="85000" />
+      <workItem from="1780989656956" duration="31000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/RagAndAgent$05_LANGCHAIN_EMBEDDINGS.coverage" NAME="05_LANGCHAIN_EMBEDDINGS 覆盖结果" MODIFIED="1775914704931" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$01_STR.coverage" NAME="01_STR 覆盖结果" MODIFIED="1775230272617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P0_Python基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$05_LANGCHAIN_CHAT.coverage" NAME="05_LANGCHAIN_CHAT 覆盖结果" MODIFIED="1775033295386" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/LearnRagAndAgent$01_API_TEST.coverage" NAME="01_API_TEST 覆盖结果" MODIFIED="1780317163231" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P1_OpenAI基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$ui_application.coverage" NAME="ui_application 覆盖结果" MODIFIED="1775405160442" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$rag_service.coverage" NAME="rag_service 覆盖结果" MODIFIED="1775921780491" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P4_RAG项目案例" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$07_FEWSHOT_PROMPT_TEMPLATE.coverage" NAME="07_FEWSHOT_PROMPT_TEMPLATE 覆盖结果" MODIFIED="1775037575990" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$11_STR_OUTPUT_PARSER.coverage" NAME="11_STR_OUTPUT_PARSER 覆盖结果" MODIFIED="1775053491772" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/LearnRagAndAgent$15_FILE_MESSAGE_HISTORY.coverage" NAME="15_FILE_MESSAGE_HISTORY 覆盖结果" MODIFIED="1775991069957" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_JSON.coverage" NAME="02_JSON 覆盖结果" MODIFIED="1775913340253" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P2_Prompt优化" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$19_PDF_LOADER.coverage" NAME="19_PDF_LOADER 覆盖结果" MODIFIED="1775919286971" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$14_MESSAGE_HISTORY.coverage" NAME="14_MESSAGE_HISTORY 覆盖结果" MODIFIED="1775118152311" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$basic_tools.coverage" NAME="basic_tools 覆盖结果" MODIFIED="1775402243435" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/agent/tool" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$conf_tool.coverage" NAME="conf_tool 覆盖结果" MODIFIED="1775392318250" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/util" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$04_MATCH.coverage" NAME="04_MATCH 覆盖结果" MODIFIED="1775313724902" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P0_Python基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$agent.coverage" NAME="agent 覆盖结果" MODIFIED="1775403976318" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/agent" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$04_MIDDLEWARE.coverage" NAME="04_MIDDLEWARE 覆盖结果" MODIFIED="1775920429528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P5_Agent开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$07_PROMPT_OPTIMIZE_EXTRACT.coverage" NAME="07_PROMPT_OPTIMIZE_EXTRACT 覆盖结果" MODIFIED="1774949039628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$03_LANGCHAIN_STREAM.coverage" NAME="03_LANGCHAIN_STREAM 覆盖结果" MODIFIED="1775914280930" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$knowledge_service.coverage" NAME="knowledge_service 覆盖结果" MODIFIED="1775399404772" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/rag" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$05_PROMPT_OPTIMIZE.coverage" NAME="05_PROMPT_OPTIMIZE 覆盖结果" MODIFIED="1774946246258" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$06_ZEROSHOT_PROMPT_TEMPLATE.coverage" NAME="06_ZEROSHOT_PROMPT_TEMPLATE 覆盖结果" MODIFIED="1775915151695" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$log_tool.coverage" NAME="log_tool 覆盖结果" MODIFIED="1775392853762" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/util" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$22_RUNNABLE_PASSTHROUGH.coverage" NAME="22_RUNNABLE_PASSTHROUGH 覆盖结果" MODIFIED="1775215364686" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$04_LANGCHAIN_STREAM.coverage" NAME="04_LANGCHAIN_STREAM 覆盖结果" MODIFIED="1775032600110" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$01_AGENT_TEST.coverage" NAME="01_AGENT_TEST 覆盖结果" MODIFIED="1775920039460" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P5_Agent开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$03_OPERATOR.coverage" NAME="03_OPERATOR 覆盖结果" MODIFIED="1775231020238" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P0_Python基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_LANGCHAIN_WITH_TONGYI.coverage" NAME="02_LANGCHAIN_WITH_TONGYI 覆盖结果" MODIFIED="1775032264111" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$10_OP_OVERLOAD.coverage" NAME="10_OP_OVERLOAD 覆盖结果" MODIFIED="1775915862299" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$my_agent.coverage" NAME="my_agent 覆盖结果" MODIFIED="1775923532971" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/agent" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$logger_handler.coverage" NAME="logger_handler 覆盖结果" MODIFIED="1775391342000" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/util" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$06_JSON.coverage" NAME="06_JSON 覆盖结果" MODIFIED="1774947641533" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$01_COSINE_SIMILARITY.coverage" NAME="01_COSINE_SIMILARITY 覆盖结果" MODIFIED="1774954063675" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$12_JSON_OUTPUT_PARSER.coverage" NAME="12_JSON_OUTPUT_PARSER 覆盖结果" MODIFIED="1775053372161" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$14_TEMP_MESSAGE_HISTORY.coverage" NAME="14_TEMP_MESSAGE_HISTORY 覆盖结果" MODIFIED="1775917492468" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_AGENT_STREAM.coverage" NAME="02_AGENT_STREAM 覆盖结果" MODIFIED="1775920195962" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P5_Agent开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_OPENAI_USAGE.coverage" NAME="02_OPENAI_USAGE 覆盖结果" MODIFIED="1774940901887" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$13_RUNNABLE_LAMBDA.coverage" NAME="13_RUNNABLE_LAMBDA 覆盖结果" MODIFIED="1775053918866" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$vector_store_service.coverage" NAME="vector_store_service 覆盖结果" MODIFIED="1775209515455" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P4_RAG项目案例" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$15_FILE_MESSAGE_HISTORY.coverage" NAME="15_FILE_MESSAGE_HISTORY 覆盖结果" MODIFIED="1775979951623" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$01_STRING.coverage" NAME="01_STRING 覆盖结果" MODIFIED="1775230545040" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P0_Python基础" />
+    <SUITE FILE_PATH="coverage/LearnRagAndAgent$06_ZEROSHOT_PROMPT_TEMPLATE.coverage" NAME="06_ZEROSHOT_PROMPT_TEMPLATE 覆盖结果" MODIFIED="1780317005493" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$08_PROMPT_OPTIMIZE_MATCH.coverage" NAME="08_PROMPT_OPTIMIZE_MATCH 覆盖结果" MODIFIED="1774950022613" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$09_CHAIN.coverage" NAME="09_CHAIN 覆盖结果" MODIFIED="1775041710032" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$03_REACT.coverage" NAME="03_REACT 覆盖结果" MODIFIED="1775920331760" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P5_Agent开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$04_HISTORY.coverage" NAME="04_HISTORY 覆盖结果" MODIFIED="1774941934407" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$04_LANGCHAIN_CHAT.coverage" NAME="04_LANGCHAIN_CHAT 覆盖结果" MODIFIED="1775050337314" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/LearnRagAndAgent$02_AGENT_STREAM.coverage" NAME="02_AGENT_STREAM 覆盖结果" MODIFIED="1780317642519" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P5_Agent开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$06_LANGCHAIN_PROMPT_TEMPLATE.coverage" NAME="06_LANGCHAIN_PROMPT_TEMPLATE 覆盖结果" MODIFIED="1775036065813" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$21_RAG_PROMPT.coverage" NAME="21_RAG_PROMPT 覆盖结果" MODIFIED="1775919682389" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$file_uploader.coverage" NAME="file_uploader 覆盖结果" MODIFIED="1775203279404" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P4_RAG项目案例" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$01_API_TEST.coverage" NAME="01_API_TEST 覆盖结果" MODIFIED="1775632752891" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P1_OpenAI基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$08_CHAT_PROMPT_TEMPLATE.coverage" NAME="08_CHAT_PROMPT_TEMPLATE 覆盖结果" MODIFIED="1775917312142" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$03_STREAM.coverage" NAME="03_STREAM 覆盖结果" MODIFIED="1774941209055" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$prompt_tool.coverage" NAME="prompt_tool 覆盖结果" MODIFIED="1775394430702" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P6_Agent项目案例/util" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$16_CSV_LOADER.coverage" NAME="16_CSV_LOADER 覆盖结果" MODIFIED="1775918798649" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_LANGCHAIN_LLMS.coverage" NAME="02_LANGCHAIN_LLMS 覆盖结果" MODIFIED="1775631354982" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$20_VECTOR_STORES.coverage" NAME="20_VECTOR_STORES 覆盖结果" MODIFIED="1775919465831" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$02_INPUT.coverage" NAME="02_INPUT 覆盖结果" MODIFIED="1775230799823" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P0_Python基础" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$17_JSON_LOADER.coverage" NAME="17_JSON_LOADER 覆盖结果" MODIFIED="1775919113848" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+    <SUITE FILE_PATH="coverage/RagAndAgent$18_TEXT_LOADER.coverage" NAME="18_TEXT_LOADER 覆盖结果" MODIFIED="1775919259919" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/P3_RAG开发" />
+  </component>
+</project>

@@ -1,0 +1,48 @@
+2026-04-05 22:22:36,340 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫拖一体机器人100问.txt
+2026-04-05 22:22:40,574 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/维护保养.txt
+2026-04-05 22:22:48,169 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/故障排除.txt
+2026-04-05 22:22:51,616 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问2.txt
+2026-04-05 22:22:55,452 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/选购指南.txt
+2026-04-05 22:22:58,333 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问.pdf
+2026-04-05 22:28:14,744 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫拖一体机器人100问.txt
+2026-04-05 22:28:19,146 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/维护保养.txt
+2026-04-05 22:28:26,918 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/故障排除.txt
+2026-04-05 22:28:30,464 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问2.txt
+2026-04-05 22:28:34,232 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/选购指南.txt
+2026-04-05 22:28:37,492 - agent - INFO - knowledge_service.py:49 - [load_documents] 文件已加载至知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问.pdf
+2026-04-05 22:29:01,813 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫拖一体机器人100问.txt
+2026-04-05 22:29:01,814 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/维护保养.txt
+2026-04-05 22:29:01,815 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/故障排除.txt
+2026-04-05 22:29:01,815 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问2.txt
+2026-04-05 22:29:01,816 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/选购指南.txt
+2026-04-05 22:29:01,817 - agent - WARNING - knowledge_service.py:36 - [load_documents] 该文件已存在于知识库：/home/zincoid/PROJECT/RagAndAgent/P6_Agent项目案例/docs/扫地机器人100问.pdf
+2026-04-05 23:46:19,352 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加1条消息
+2026-04-05 23:46:19,352 - agent - DEBUG - middleware.py:36 - [log_before_model] HumanMessage | 给我生成我的使用报告
+2026-04-05 23:46:22,535 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fill_context_for_report({})
+2026-04-05 23:46:22,535 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fill_context_for_report 调用成功
+2026-04-05 23:46:22,536 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加3条消息
+2026-04-05 23:46:22,536 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | fill_context_for_report 已调用
+2026-04-05 23:46:24,313 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_user_id({})
+2026-04-05 23:46:24,314 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_user_id 调用成功
+2026-04-05 23:46:24,314 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加5条消息
+2026-04-05 23:46:24,314 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 1004
+2026-04-05 23:46:25,737 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_current_month({})
+2026-04-05 23:46:25,738 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_current_month 调用成功
+2026-04-05 23:46:25,739 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加7条消息
+2026-04-05 23:46:25,739 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 2025-01
+2026-04-05 23:46:28,598 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fetch_external_data({'user_id': '1004', 'month': '2025-01'})
+2026-04-05 23:46:28,601 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fetch_external_data 调用成功
+2026-04-05 23:46:28,601 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加9条消息
+2026-04-05 23:46:28,601 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | {"特征": "85㎡ | 2猫 | 混合地面", "效率": "猫砂泼洒处理:8次/月\\n自动回充成功率:89%", "耗材": "主刷缠绕:严重\\n滤网更换:急需", "对比": "建议升级吸力至2500Pa"}
+2026-04-05 23:46:30,993 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '扫地机器人主刷缠绕严重处理方法'})
+2026-04-05 23:46:36,644 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-05 23:46:36,645 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加11条消息
+2026-04-05 23:46:36,645 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 使用配套清理工具或剪刀小心去除缠绕物；若主刷卡死，可清理杂物、滴润滑油后尝试拆卸；长期在长毛地毯使用时，建议开启防缠绕功能或更换防缠绕主刷。
+2026-04-05 23:46:38,682 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '扫地机器人滤网更换周期和方法'})
+2026-04-05 23:46:42,463 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-05 23:46:42,464 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加13条消息
+2026-04-05 23:46:42,464 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 扫地机器人滤网更换周期和方法如下：HEPA滤网建议每3-6个月更换一次，每周用软毛刷清理表面灰尘，每1-2个月可清水冲洗（不可揉搓），阴凉处晾干后装回；尘盒初效滤网每月清水冲洗并晾干，每6个月更换一次。滤网堵塞会导致吸力下降和异响，应及时清理或更换。
+2026-04-05 23:46:44,139 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '多宠物家庭扫地机器人使用建议'})
+2026-04-05 23:46:47,872 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-05 23:46:47,873 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加15条消息
+2026-04-05 23:46:47,873 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 多宠物家庭使用扫地机器人时，应选择具备强化吸力（建议≥3000Pa）和防缠绕功能的机型。开启“宠物模式”以增大吸力和清扫频次，每次清扫后需全面清理主刷、尘盒和拖布，每天清理尘盒和滚刷，每周进行除味消毒，并将耗材更换周期缩短50%。

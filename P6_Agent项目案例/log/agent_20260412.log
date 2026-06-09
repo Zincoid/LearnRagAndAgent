@@ -1,0 +1,30 @@
+2026-04-12 00:05:36,539 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加1条消息
+2026-04-12 00:05:36,539 - agent - DEBUG - middleware.py:36 - [log_before_model] HumanMessage | 给我生成我的使用报告
+2026-04-12 00:05:38,761 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_user_id({})
+2026-04-12 00:05:38,762 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_user_id 调用成功
+2026-04-12 00:05:38,763 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加3条消息
+2026-04-12 00:05:38,763 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 1002
+2026-04-12 00:05:40,537 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_current_month({})
+2026-04-12 00:05:40,594 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_current_month 调用成功
+2026-04-12 00:05:40,596 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加5条消息
+2026-04-12 00:05:40,596 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 2025-09
+2026-04-12 00:05:43,047 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fill_context_for_report({})
+2026-04-12 00:05:43,047 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fill_context_for_report 调用成功
+2026-04-12 00:05:43,048 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加7条消息
+2026-04-12 00:05:43,049 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | fill_context_for_report 已调用
+2026-04-12 00:05:48,750 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fetch_external_data({'user_id': '1002', 'month': '2025-09'})
+2026-04-12 00:05:48,756 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fetch_external_data 调用成功
+2026-04-12 00:05:48,757 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加9条消息
+2026-04-12 00:05:48,757 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | {"特征": "70㎡公寓 | 情侣 | 瓷砖", "效率": "覆盖率:87%\\n避障失败:3次/周（电线+拖鞋）", "耗材": "边刷磨损:中度\\n尘盒清理:每2天", "对比": "拖地功能使用率低于同类32%+建议整理杂物"}
+2026-04-12 00:05:51,073 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '扫地机器人边刷磨损保养建议'})
+2026-04-12 00:05:54,497 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-12 00:05:54,498 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加11条消息
+2026-04-12 00:05:54,498 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 边刷磨损至刷毛长度小于1厘米时应立即更换；每日清理边刷上的灰尘和杂物，确保其正常旋转并将边角灰尘扫入吸口。
+2026-04-12 00:05:56,582 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '扫地机器人避障失败处理方法'})
+2026-04-12 00:05:59,963 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-12 00:05:59,964 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加13条消息
+2026-04-12 00:05:59,964 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 扫地机器人避障失败时，应清理机身前方避障摄像头和传感器上的灰尘或水渍，确保无遮挡；检查并轻按防撞条确认回弹正常；清理周围障碍物；在APP中开启“高级避障模式”并重新建图。
+2026-04-12 00:06:02,647 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '扫地机器人拖地功能使用频率建议'})
+2026-04-12 00:06:08,233 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-12 00:06:08,236 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加15条消息
+2026-04-12 00:06:08,237 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 拖地功能使用频率应根据环境调整：北方干燥多灰环境可每日拖地，调至中档出水量；厨房重油污环境拖地后需立即清理拖布和水箱，建议按需使用；卫生间禁止拖地；水泥地或老旧地砖环境应减少拖地频次以防灰尘结块；木地板环境宜用干拖模式，避免积水；瓷砖/大理石环境可正常拖地但需及时清理水渍；长毛地毯环境应关闭拖地功能以防发霉；宠物家庭每次清扫后需全面清理拖布，拖地频次依清洁需求而定。

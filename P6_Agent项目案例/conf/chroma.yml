@@ -1,0 +1,12 @@
+collection_name: agent_project_collection
+persist_directory: /mnt/y/Data/Chroma  # 仅该项为绝对路径 其他路径均为项目根相对路径
+k: 3
+
+knowledge_data_path: docs
+allowed_knowledge_types: ['txt', 'pdf']
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", " ", ""]
+split_lower_bound: 200
+
+md5_path: data/md5.txt

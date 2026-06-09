@@ -1,0 +1,26 @@
+2026-04-11 01:39:30,629 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加1条消息
+2026-04-11 01:39:30,629 - agent - DEBUG - middleware.py:36 - [log_before_model] HumanMessage | 给我生成我的使用报告
+2026-04-11 01:39:34,260 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_user_id({})
+2026-04-11 01:39:34,261 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_user_id 调用成功
+2026-04-11 01:39:34,262 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加3条消息
+2026-04-11 01:39:34,262 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 1009
+2026-04-11 01:39:35,869 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：get_current_month({})
+2026-04-11 01:39:35,870 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 get_current_month 调用成功
+2026-04-11 01:39:35,871 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加5条消息
+2026-04-11 01:39:35,871 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 2025-10
+2026-04-11 01:39:37,876 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fill_context_for_report({})
+2026-04-11 01:39:37,877 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fill_context_for_report 调用成功
+2026-04-11 01:39:37,878 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加7条消息
+2026-04-11 01:39:37,878 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | fill_context_for_report 已调用
+2026-04-11 01:39:40,650 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：fetch_external_data({'user_id': '1009', 'month': '2025-10'})
+2026-04-11 01:39:40,657 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 fetch_external_data 调用成功
+2026-04-11 01:39:40,658 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加9条消息
+2026-04-11 01:39:40,658 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | {"特征": "80㎡两居 | 养宠 | 仿实木", "效率": "宠物毛发清理:89%\\n自动回充成功率:94%", "耗材": "胶刷缠绕:轻度\\n滤网寿命:剩余45天", "对比": "养宠家庭中清洁效率处于中上等水平"}
+2026-04-11 01:39:42,980 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '养宠家庭扫地机器人保养建议'})
+2026-04-11 01:39:46,953 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-11 01:39:46,954 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加11条消息
+2026-04-11 01:39:46,955 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 养宠家庭使用扫地机器人需每日清理主刷、尘盒和拖布，及时清除防撞条缝隙及边刷上的毛发，防止卡顿或电机损坏；若接触宠物粪便应立即用湿巾和中性洗涤剂清洁；每周进行除味消毒，并将耗材更换周期缩短50%。
+2026-04-11 01:39:49,438 - agent - INFO - middleware.py:19 - [monitor_tool] 执行工具：rag_summarize({'query': '仿实木地板扫地机器人使用注意事项'})
+2026-04-11 01:39:51,948 - agent - INFO - middleware.py:22 - [monitor_tool] 工具 rag_summarize 调用成功
+2026-04-11 01:39:51,949 - agent - INFO - middleware.py:35 - [log_before_model] 即将调用模型并附加13条消息
+2026-04-11 01:39:51,949 - agent - DEBUG - middleware.py:36 - [log_before_model] ToolMessage | 仿实木地板环境使用扫地机器人时，应调至低档出水量或使用干拖模式，避免地面积水；每周对机器人轮组进行除尘，防止泥沙磨损地板。
